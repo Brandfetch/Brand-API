@@ -4,7 +4,7 @@ Brandfetch's Brand API provides comprehensive brand intelligence for B2B applica
 
 Read our docs to integrate our APIs. Here are our different links:
 
-[Visit our Website](https://brandfetch.com/developers/brand-api) &bull; [Read the Docs](https://docs.brandfetch.com/docs/brand-api) &bull; [View pricing](https://brandfetch.com/developers/pricing)
+[Visit our Website](https://brandfetch.com/developers/brand-api) &bull; [Read the Docs](https://docs.brandfetch.com/brand-api/overview) &bull; [View pricing](https://brandfetch.com/developers/pricing)
 
 ## Why Choose Brandfetch?
 Transform your B2B relationships with personalized, branded experiences. Our Brand API delivers complete brand intelligence to help you create tailored outreach, customized proposals, and personalized experiences that drive higher engagement and conversion rates.
